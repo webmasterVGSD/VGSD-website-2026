@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-29T05:59:03.292Z",
+  "bijgewerkt": "2026-11-29T15:26:12.925Z",
   "teams": [
     {
       "positie": 1,
@@ -99,6 +99,18 @@
     },
     {
       "positie": 9,
+      "naam": "VA",
+      "gespeeld": 10,
+      "gewonnen": 4,
+      "gelijk": 1,
+      "verloren": 5,
+      "doelpuntenVoor": 24,
+      "doelpuntenTegen": 31,
+      "doelsaldo": -7,
+      "punten": 13
+    },
+    {
+      "positie": 10,
       "naam": "RA",
       "gespeeld": 10,
       "gewonnen": 3,
@@ -110,7 +122,7 @@
       "punten": 12
     },
     {
-      "positie": 10,
+      "positie": 11,
       "naam": "DR",
       "gespeeld": 10,
       "gewonnen": 3,
@@ -122,7 +134,7 @@
       "punten": 10
     },
     {
-      "positie": 11,
+      "positie": 12,
       "naam": "NH",
       "gespeeld": 9,
       "gewonnen": 3,
@@ -131,18 +143,6 @@
       "doelpuntenVoor": 30,
       "doelpuntenTegen": 38,
       "doelsaldo": -8,
-      "punten": 10
-    },
-    {
-      "positie": 12,
-      "naam": "VA",
-      "gespeeld": 9,
-      "gewonnen": 3,
-      "gelijk": 1,
-      "verloren": 5,
-      "doelpuntenVoor": 13,
-      "doelpuntenTegen": 29,
-      "doelsaldo": -16,
       "punten": 10
     },
     {
@@ -160,13 +160,13 @@
     {
       "positie": 14,
       "naam": "VV",
-      "gespeeld": 8,
+      "gespeeld": 9,
       "gewonnen": 3,
       "gelijk": 0,
-      "verloren": 5,
-      "doelpuntenVoor": 25,
-      "doelpuntenTegen": 51,
-      "doelsaldo": -26,
+      "verloren": 6,
+      "doelpuntenVoor": 27,
+      "doelpuntenTegen": 62,
+      "doelsaldo": -35,
       "punten": 9
     },
     {
