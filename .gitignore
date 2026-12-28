@@ -17,3 +17,6 @@ Thumbs.db
 .claude/
 .playwright-mcp/
 .agents/
+
+# Tailwind build tooling (css/tailwind.css wordt wel gecommit)
+tailwind/node_modules/

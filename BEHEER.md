@@ -190,3 +190,9 @@ curl -sL https://cdn.jsdelivr.net/npm/@sveltia/cms@NIEUW/dist/sveltia-cms.js | o
 ```
 
 Zet het resultaat achter `sha384-` bij `integrity`.
+
+## Opmaak (Tailwind), iconen en kaart
+
+De site laadt geen code meer van externe sites: de opmaak staat in `css/tailwind.css`, de iconen en de kaart
+in `vendor/`. Gebruik je in de HTML een nieuwe Tailwind-klasse, bouw dan `css/tailwind.css` opnieuw;
+zie `tailwind/README.md`. Voor teksten en foto's via de beheerpagina is dat nooit nodig.

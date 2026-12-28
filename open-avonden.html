@@ -9,45 +9,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<link rel="stylesheet" href="vendor/phosphor-2.1.1/regular/style.css">
+<link rel="stylesheet" href="vendor/phosphor-2.1.1/fill/style.css">
 
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          brand: {
-            50:  '#FBEEF0',
-            100: '#F3D9DD',
-            300: '#C77E8C',
-            500: '#93374B',
-            600: '#7A1F35',
-            700: '#5C1727',
-            900: '#3A0E18',
-          },
-          warm: {
-            50:  '#FDFAF6',
-            100: '#F7F1EA',
-          },
-          ink: {
-            900: '#241B1D',
-            700: '#4A3B3E',
-            500: '#77646A',
-          },
-        },
-        fontFamily: {
-          display: ['Outfit', 'sans-serif'],
-          body: ['"Plus Jakarta Sans"', 'sans-serif'],
-        },
-        maxWidth: {
-          'container': '1280px',
-        },
-      },
-    },
-  };
-</script>
 
 <style>
   :root {
@@ -183,6 +147,8 @@
     }
   }
 </style>
+<!-- Tailwind, gebouwd uit tailwind/ (zie tailwind/README.md). Bewust als laatste, zoals de oude CDN-versie. -->
+<link rel="stylesheet" href="css/tailwind.css">
 </head>
 
 <body class="font-body text-ink-900 antialiased" data-pagina="paginas/open-avonden" data-blokken="intro leeg cta">
@@ -431,6 +397,15 @@
 <script>
   // Volledig jaaroverzicht van alle open avonden, chronologisch, met een
   // status-badge (geweest / eerstvolgende / aankomend) per avond.
+  // Tekst uit de beheerpagina wordt hieronder in HTML gezet; escapen voorkomt dat er HTML/scripts in meekomen.
+  function esc(waarde) {
+    return String(waarde ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
   VGSD.ready.then(({ site, openAvonden: activiteiten }) => {
     const lijstEl = document.getElementById('open-avonden-lijst');
     const leegEl = document.getElementById('open-avonden-leeg');
@@ -479,7 +454,7 @@
       const berichtItem = `Hallo, ik ben ... en ik zou me graag aanmelden voor de open avond van ${item.titel} op ${volledigLabel}, ${tijdFormat.format(item.when)} uur.`;
       const cta = isGeweest
         ? ''
-        : `<a href="${VGSD.waLink(site, berichtItem)}" target="_blank" rel="noopener" class="btn ${isEerstvolgende ? 'btn-primary bg-warm-50 text-brand-700' : 'btn-ghost border border-brand-600 text-brand-600'} mt-4 sm:mt-0 shrink-0 inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold">Meld je aan</a>`;
+        : `<a href="${esc(VGSD.waLink(site, berichtItem))}" target="_blank" rel="noopener" class="btn ${isEerstvolgende ? 'btn-primary bg-warm-50 text-brand-700' : 'btn-ghost border border-brand-600 text-brand-600'} mt-4 sm:mt-0 shrink-0 inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold">Meld je aan</a>`;
 
       return `
         <div class="reveal card-tilt rounded-2xl border p-6 sm:p-7 shadow-[0_8px_24px_-12px_rgba(58,14,24,0.12)] flex flex-col sm:flex-row sm:items-center gap-5 ${kaartKleur} ${kaartOpacity}" style="transition-delay:${Math.min(i, 6) * 60}ms">
@@ -490,13 +465,13 @@
             </div>
             <div class="min-w-0">
               ${badge}
-              <h3 class="mt-1.5 font-display font-semibold text-lg ${titelKleur}">${item.titel}</h3>
+              <h3 class="mt-1.5 font-display font-semibold text-lg ${titelKleur}">${esc(item.titel)}</h3>
             </div>
           </div>
           <div class="flex-1 min-w-0">
             <p class="text-sm ${metaKleur}">${volledigLabelHoofdletter}, ${tijdFormat.format(item.when)} uur</p>
-            <p class="mt-0.5 flex items-center gap-1.5 text-sm ${metaKleur}"><i class="ph ph-map-pin"></i> ${item.locatie}</p>
-            <p class="mt-2 leading-relaxed text-[15px] ${bodyKleur}">${item.omschrijving}</p>
+            <p class="mt-0.5 flex items-center gap-1.5 text-sm ${metaKleur}"><i class="ph ph-map-pin"></i> ${esc(item.locatie)}</p>
+            <p class="mt-2 leading-relaxed text-[15px] ${bodyKleur}">${esc(item.omschrijving)}</p>
           </div>
           ${cta}
         </div>

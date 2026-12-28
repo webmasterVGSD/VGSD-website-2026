@@ -40,6 +40,13 @@
     return cijfers.startsWith('0') && !cijfers.startsWith('00') ? `+31${cijfers.slice(1)}` : cijfers;
   }
 
+  // Links uit de beheerpagina: alleen gewone links toestaan (geen javascript: e.d.).
+  // Iets zonder herkenbaar begin (bv. "www.vgsd.nl") wordt een https-link.
+  function veiligeLink(link) {
+    const s = String(link).trim();
+    return /^(https?:|mailto:|tel:|#|\/|[\w-]+\.html)/i.test(s) ? s : `https://${s}`;
+  }
+
   function maakWaLink(site, tekst) {
     return `https://wa.me/${site.whatsapp.nummer}${tekst ? `?text=${encodeURIComponent(tekst)}` : ''}`;
   }
@@ -73,7 +80,7 @@
     document.querySelectorAll('[data-site-social]').forEach((el) => {
       const w = waarde(site, `social.${el.dataset.siteSocial}`);
       if (w) {
-        el.href = w;
+        el.href = veiligeLink(w);
         el.target = '_blank';
         el.rel = 'noopener';
       }
@@ -226,7 +233,7 @@
         ouder.appendChild(s);
       } else if (m[3] != null) {
         const a = document.createElement('a');
-        a.href = /^(https?:|mailto:|tel:|#|\/|[\w-]+\.html)/i.test(m[4]) ? m[4] : `https://${m[4]}`;
+        a.href = veiligeLink(m[4]);
         if (/^https?:/i.test(a.getAttribute('href'))) {
           a.target = '_blank';
           a.rel = 'noopener';
@@ -301,7 +308,7 @@
       if (w && w.positie) el.style.objectPosition = w.positie;
     });
     vul('inhoud-alt', (el, w) => { el.alt = w; });
-    vul('inhoud-href', (el, w) => { el.href = w; });
+    vul('inhoud-href', (el, w) => { el.href = veiligeLink(w); });
     vul('inhoud-mailto', (el, w) => {
       el.href = `mailto:${w}${el.dataset.mailOnderwerp ? `?subject=${encodeURIComponent(el.dataset.mailOnderwerp)}` : ''}`;
     });

@@ -110,3 +110,4 @@
   - Hosting voor de Astro-front-end kiezen en inrichten (Cloudflare Pages of Vercel, zie README).
   - Rebuild-trigger inrichten (bv. WordPress-webhook die een nieuwe Cloudflare/Vercel-deploy start), want de front-end is statisch en moet opnieuw gebouwd worden bij nieuwe WP-content.
   - De oude statische site (`index.html`, `activiteiten.html`, `open-avonden.html` in de repo-root) blijft voorlopig staan als referentie/fallback; opruimen zodra de Astro-site alle content en pagina's dekt.
+- [x] **Opmaak, iconen en kaart lokaal in plaats van via CDN** — gecontroleerd en gepubliceerd op 2026-12-28. Alle 17 pagina's vergeleken met de vorige versie (1280, 768 en 390 px; plus mobiel menu, popups, FAQ en lightbox): geen zichtbare verschillen, op een afronding van 1 kleurwaarde na. `css/tailwind.css` komt overeen met een verse build. Google Fonts komt nog wel van Google.

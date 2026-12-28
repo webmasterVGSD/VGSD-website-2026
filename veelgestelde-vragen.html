@@ -9,45 +9,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<link rel="stylesheet" href="vendor/phosphor-2.1.1/regular/style.css">
+<link rel="stylesheet" href="vendor/phosphor-2.1.1/fill/style.css">
 
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          brand: {
-            50:  '#FBEEF0',
-            100: '#F3D9DD',
-            300: '#C77E8C',
-            500: '#93374B',
-            600: '#7A1F35',
-            700: '#5C1727',
-            900: '#3A0E18',
-          },
-          warm: {
-            50:  '#FDFAF6',
-            100: '#F7F1EA',
-          },
-          ink: {
-            900: '#241B1D',
-            700: '#4A3B3E',
-            500: '#77646A',
-          },
-        },
-        fontFamily: {
-          display: ['Outfit', 'sans-serif'],
-          body: ['"Plus Jakarta Sans"', 'sans-serif'],
-        },
-        maxWidth: {
-          'container': '1280px',
-        },
-      },
-    },
-  };
-</script>
 
 <style>
   :root {
@@ -193,6 +157,8 @@
     text-underline-offset: 2px;
   }
 </style>
+<!-- Tailwind, gebouwd uit tailwind/ (zie tailwind/README.md). Bewust als laatste, zoals de oude CDN-versie. -->
+<link rel="stylesheet" href="css/tailwind.css">
 </head>
 
 <body class="font-body text-ink-900 antialiased" data-pagina="paginas/veelgestelde-vragen" data-blokken="intro vragen cta">
