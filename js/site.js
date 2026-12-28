@@ -29,7 +29,7 @@
     return Object.fromEntries(blokken.map((blok, i) => [blok, inhoud[i]]));
   }
 
-  const INSTELLINGEN_BLOKKEN = ['whatsapp', 'contact', 'social', 'cta', 'footer'];
+  const INSTELLINGEN_BLOKKEN = ['whatsapp', 'contact', 'social', 'cta', 'footer', 'banner'];
 
   function waarde(obj, pad) {
     return pad.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
@@ -84,6 +84,34 @@
         el.target = '_blank';
         el.rel = 'noopener';
       }
+    });
+  }
+
+  // Melding boven aan elke pagina (beheerpagina: Instellingen → Banner). Staat in de <header>,
+  // zodat hij bij het scrollen zichtbaar blijft.
+  function toonBanner(site) {
+    const banner = site.banner || {};
+    const header = document.querySelector('header');
+    if (!header || banner.tonen !== true || !String(banner.tekst || '').trim()) return;
+    const el = document.createElement('div');
+    el.id = 'site-banner';
+    el.setAttribute('role', 'status');
+    el.className = 'bg-brand-700 text-warm-50 text-center text-sm font-semibold px-6 py-2.5 [&_a]:underline';
+    el.append(...rijkeTekst(banner.tekst, site));
+    header.prepend(el);
+  }
+
+  // Een contactblok met "uit huidig bestuur" neemt naam en telefoonnummer van de abactis over van
+  // het bovenste bestuur in data/besturen.json, zodat die maar op één plek ingevuld hoeven te worden.
+  async function vulAbactis(pagina) {
+    const personen = (pagina.personen && pagina.personen.personen) || [];
+    const blokken = personen.filter((p) => p.uitHuidigBestuur);
+    if (!blokken.length) return;
+    const bestuur = await laad('besturen').then((d) => d.besturen[0]).catch(() => null);
+    if (!bestuur) return;
+    blokken.forEach((p) => {
+      p.naam = bestuur.abactisContact || bestuur.abactis || '';
+      p.telefoon = bestuur.abactisTelefoon || '';
     });
   }
 
@@ -321,6 +349,7 @@
 
   const ready = Promise.all([laadBlokken('instellingen', INSTELLINGEN_BLOKKEN), laad('activiteiten')]).then(([site, activiteiten]) => {
     vulSiteGegevens(site);
+    toonBanner(site);
     vulVolgendeOpenAvond(site, activiteiten.openAvonden);
     return { site, openAvonden: activiteiten.openAvonden };
   });
@@ -333,7 +362,8 @@
   const inhoud = Promise.all([
     ready.catch(() => ({ site: {} })),
     paginaMap ? laadBlokken(paginaMap, paginaBlokken) : Promise.resolve({}),
-  ]).then(([{ site }, pagina]) => {
+  ]).then(async ([{ site }, pagina]) => {
+    await vulAbactis(pagina);
     vulInhoud(document, pagina, site, false);
     initReveal();
     return { pagina, site };

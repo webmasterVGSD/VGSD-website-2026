@@ -21,10 +21,10 @@ staat in formulieren op de beheerpagina.
 | **Fotoalbum** | De introtekst en de foto's (met onderschrift, volgorde, tijdelijk uitzetten) |
 | **Wonen in Delft** | De teksten, de foto, en het rode contactblok (mailadres en voorgetypt WhatsApp-bericht) |
 | **Langskomen** | De teksten, de foto, en het aanmeldblok: mailadres, de studies waarmee iemand kan meelopen en de zinnen waaruit het voorgetypte bericht wordt opgebouwd (met {naam} en {studie} als invulplekken) |
-| **Contact** | De contactblokken (naam van de abactis, mailadressen, telefoonnummers), het WhatsApp-blok en de tegels onderaan. Het postadres komt uit Instellingen |
+| **Contact** | De contactblokken (mailadressen; naam en nummer van de abactis komen uit Besturen, bovenste bestuur), het WhatsApp-blok en de tegels onderaan. Het postadres komt uit Instellingen |
 | **Veelgestelde vragen** | De introtekst, de vragen en antwoorden (toevoegen, aanpassen, volgorde) en het rode blok onderaan |
 | **Zakelijk (sponsors)** | De pagina `zakelijk.html`: logo's van sponsors en partners (met link naar hun website), de uitgelichte sponsoractie (Poliswijzer; alleen aan rond de jaarwisseling), SponsorKliks (tekst, uitleg, uitgelichte winkels en winkels per categorie), het blok "Partner worden" (met eigen mailadres voor sponsoring) en de logo's onder TrafficToday |
-| **Instellingen** | WhatsApp-nummer, adres, e-mailadressen, telefoonnummer, Instagram-link, het rode blok "Nieuwsgierig geworden?" dat onder meerdere pagina's staat, en de teksten in de footer |
+| **Instellingen** | De banner (melding boven elke pagina, bijvoorbeeld bij onderhoud), WhatsApp-nummer, adres, e-mailadressen, telefoonnummer, Instagram-link, het rode blok "Nieuwsgierig geworden?" dat onder meerdere pagina's staat, en de teksten in de footer |
 
 **Tijdelijk uitzetten.** Veel blokken en lijstjes hebben bovenaan een schakelaar **Tonen op de site**
 (bijvoorbeeld de Poliswijzer-actie, een sponsorlogo, een dispuut of een foto in het fotoalbum). Zet je

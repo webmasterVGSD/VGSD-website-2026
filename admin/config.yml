@@ -378,6 +378,20 @@ collections:
               - name: abactis
                 label: Abactis
                 widget: string
+              - name: abactisContact
+                label: Abactis - naam op de contactpagina
+                widget: string
+                required: false
+                hint: >-
+                  Alleen voor het huidige (bovenste) bestuur, bijvoorbeeld met voornaam. Leeg = de
+                  naam hierboven.
+              - name: abactisTelefoon
+                label: Abactis - telefoonnummer
+                widget: string
+                required: false
+                hint: >-
+                  Alleen voor het huidige (bovenste) bestuur. Komt op de contactpagina en is openbaar.
+                  Leeg = geen belknop.
               - name: fiscus
                 label: Fiscus
                 widget: string
@@ -1396,8 +1410,8 @@ collections:
             collapsed: true
             summary: '{{titel}} — {{email}}'
             hint: >-
-              Slepen verandert de volgorde op de site. Na een bestuurswissel hier de naam van de nieuwe
-              abactis invullen.
+              Slepen verandert de volgorde op de site. Naam en telefoonnummer van de abactis hoef je
+              hier niet in te vullen: die komen uit Besturen.
             fields:
               - name: tonen
                 label: Tonen op de site
@@ -1418,6 +1432,12 @@ collections:
                 label: Tekst
                 widget: text
                 hint: "Laat een lege regel tussen alinea's. Opmaak: **vet** en [linktekst](adres)."
+              - name: uitHuidigBestuur
+                label: Naam en telefoon van de abactis uit Besturen halen
+                widget: boolean
+                required: false
+                default: false
+                hint: Staat dit aan, dan worden de velden Naam en Telefoonnummer hieronder niet gebruikt.
               - name: naam
                 label: Naam (optioneel)
                 widget: string
@@ -1497,6 +1517,19 @@ collections:
     label: Instellingen
     icon: settings
     files:
+      - name: banner
+        label: Banner (melding op alle pagina's)
+        file: data/instellingen/banner.json
+        fields:
+          - name: tonen
+            label: Banner tonen
+            widget: boolean
+            default: false
+          - name: tekst
+            label: Tekst
+            widget: string
+            hint: >-
+              Bijvoorbeeld "De website is in onderhoud". Opmaak: **vet** en [linktekst](adres).
       - name: whatsapp
         label: WhatsApp
         file: data/instellingen/whatsapp.json
