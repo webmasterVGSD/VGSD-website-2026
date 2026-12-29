@@ -33,4 +33,8 @@ ze laden hun gegevens uit `data/`.
 - Nieuwe Tailwind-klasse gebruikt: in `tailwind/` `npm run build` draaien en `css/tailwind.css`
   mee committen.
 - `data/vvgsd-*-auto.json` worden automatisch gemaakt; niet met de hand bewerken.
+- Beheerpagina gewijzigd (`admin/config.yml`, eigen velden of de versie van Sveltia CMS)? Werk in
+  dezelfde commit de rondleiding bij (`admin/rondleiding.json`) en draai
+  `node scripts/rondleiding-controleren.mjs`; dat moet zonder meldingen eindigen. Zijn alleen velden
+  gewijzigd, lees dan de tekst van die pagina na: dat ziet het script niet.
 - Alles in deze map kan openbaar worden: geen wachtwoorden of tokens in bestanden zetten.

@@ -1,0 +1,99 @@
+{
+  "uitleg": "Teksten van de rondleiding in de beheerpagina (admin/rondleiding.js). Bij 'paginas' hoort elke collectie uit config.yml, met de blokken waarvoor de tekst is geschreven. Controleren: node scripts/rondleiding-controleren.mjs. Tussen accolades staan knoppen; daar komt de tekst zoals die op het scherm staat.",
+  "sveltia": "0.217.0",
+  "welkom": {
+    "titel": "Welkom in het beheer",
+    "tekst": "Hier pas je de teksten, foto's en lijsten van de website aan. Het menu bovenaan de site en de vormgeving staan in de code en kun je hier niet wijzigen. Tijdens deze rondleiding verandert er niets op de website."
+  },
+  "menu": {
+    "titel": "Alle pagina's",
+    "tekst": "Elke pagina van de website heeft hier een eigen regel. Klik je erop, dan zie je rechts de blokken waaruit die pagina bestaat. We gaan ze nu één voor één langs."
+  },
+  "paginas": {
+    "homepage": {
+      "blokken": ["hero", "overOns", "pijlers", "leden", "instagram"],
+      "tekst": "De voorpagina: de grote titel en foto bovenaan, \"Over ons\", de pijlers, de verhalen van leden en de Instagram-foto's."
+    },
+    "activiteiten": {
+      "blokken": ["intro", "kaarten"],
+      "tekst": "De tekst bovenaan en de activiteitenkaarten. Je kunt kaarten toevoegen, verwijderen en verslepen. Een kaart met \"Rood uitgelicht\" valt extra op."
+    },
+    "open_avonden": {
+      "blokken": ["kalender", "intro", "leeg", "cta"],
+      "tekst": "In de kalender zet je de open avonden. De eerstvolgende komt vanzelf in de footer van elke pagina. Verlopen avonden mag je laten staan."
+    },
+    "besturen": {
+      "blokken": ["intro", "besturen"],
+      "tekst": "Voeg hier elk jaar het nieuwe bestuur toe. Het bovenste bestuur is het huidige en staat groot op de site. De naam en het telefoonnummer van de abactis op de contactpagina komen hier ook vandaan."
+    },
+    "geschiedenis": {
+      "blokken": ["intro", "tijdlijn"],
+      "tekst": "De tekst bovenaan en de stappen in de tijdlijn, van oud naar nieuw."
+    },
+    "verbanden": {
+      "blokken": ["intro", "kaarten"],
+      "tekst": "De verbanden waar de VGSD bij hoort, elk op een eigen kaart met tekst en labeltjes, zoals de steden van de zusterverenigingen."
+    },
+    "disputen": {
+      "blokken": ["intro", "disputen"],
+      "tekst": "Per dispuut de naam, het logo, het motto, de foto en de tekst. Met \"Tonen op de site\" haal je een dispuut tijdelijk weg zonder iets kwijt te raken."
+    },
+    "kasten": {
+      "blokken": ["intro", "kasten"],
+      "tekst": "Per kast de naam, de foto, de tekst en de plek op de kaart."
+    },
+    "vvgsd": {
+      "blokken": ["hoofdpagina", "groepsfoto", "statistieken", "wedstrijdverslagen", "standEnSchema", "stand", "schema"],
+      "tekst": "Het voetbalteam: teksten, groepsfoto, topscorers en wedstrijdverslagen. De stand en het wedstrijdschema komen automatisch van Playpass. Zelf invullen hoeft alleen als dat niet meer werkt."
+    },
+    "fotoalbum": {
+      "blokken": ["intro", "fotos"],
+      "tekst": "De foto's van het fotoalbum, met onderschrift en volgorde. Maak grote foto's vóór het uploaden kleiner, liefst hooguit 1600 pixels breed."
+    },
+    "wonen_in_delft": {
+      "blokken": ["intro", "info", "contact"],
+      "tekst": "De tekst en foto over wonen in Delft, en het rode contactblok met het mailadres en het voorgetypte WhatsApp-bericht."
+    },
+    "langskomen": {
+      "blokken": ["intro", "info", "aanmelden"],
+      "tekst": "De tekst en foto, en het blok waarmee iemand zich aanmeldt. Daar staan ook de studies om mee te lopen en de zinnen van het voorgetypte bericht."
+    },
+    "veelgestelde_vragen": {
+      "blokken": ["intro", "vragen", "cta"],
+      "tekst": "De vragen en antwoorden. Controleer hier elk jaar of data en jaartallen nog kloppen."
+    },
+    "zakelijk": {
+      "blokken": ["intro", "partners", "actie", "sponsorkliks", "partnerWorden", "traffictoday"],
+      "tekst": "De logo's en links van sponsors en partners, de uitgelichte actie, SponsorKliks en het mailadres voor nieuwe partners."
+    },
+    "contact": {
+      "blokken": ["intro", "personen", "snel", "doorverwijzen"],
+      "tekst": "De contactblokken en de tegels onderaan. De gegevens van de abactis komen uit Besturen en het adres komt uit Instellingen; die wijzig je dus daar."
+    },
+    "instellingen": {
+      "blokken": ["banner", "whatsapp", "contact", "social", "cta", "footer"],
+      "tekst": "Wat hier staat, geldt voor de hele website: de banner boven elke pagina, het WhatsApp-nummer, het adres, de e-mailadressen, Instagram en de footer."
+    }
+  },
+  "nieuwePagina": "Hiernaast staan de blokken van deze pagina. Klik op een blok om het aan te passen.",
+  "velden": {
+    "titel": "Een blok aanpassen",
+    "tekst": "Klik je op een blok, dan opent dit formulier. Links staan de velden. Bij sommige velden staat eronder extra uitleg. Een veld met een sterretje is verplicht."
+  },
+  "voorbeeld": {
+    "titel": "Meelezen",
+    "tekst": "Rechts zie je wat er is ingevuld. Dit is een overzicht van de inhoud, niet hoe het er op de website uitziet."
+  },
+  "opslaan": {
+    "titel": "Opslaan",
+    "tekst": "Klaar? Klik op {opslaan}. De knop is grijs zolang je niets hebt gewijzigd. Na 1 tot 2 minuten staat de wijziging op de website."
+  },
+  "bovenbalk": {
+    "titel": "De bovenbalk",
+    "tekst": "Van links naar rechts: het logo ({site}), de pagina's ({inhoud}), alle foto's ({media}), het zoekveld, het plusje ({aanmaken}) en je account ({account}), waar je ook uitlogt."
+  },
+  "einde": {
+    "titel": "Dat was het",
+    "tekst": "Wil je de rondleiding nog eens zien? Klik dan op deze knop. Meer uitleg staat in BEHEER.md, in de projectmap op GitHub."
+  }
+}

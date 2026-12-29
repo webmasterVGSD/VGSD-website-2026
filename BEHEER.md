@@ -5,6 +5,9 @@ staat in formulieren op de beheerpagina.
 
 **Beheerpagina:** `https://preview.vgsd.nl/admin/` (straks het echte domein + `/admin/`)
 
+**Nieuw hier?** Klik na het inloggen bovenaan op **Rondleiding**. Die loopt alle pagina's langs en laat
+zien hoe je iets aanpast en opslaat. De eerste keer vraagt de beheerpagina zelf of je hem wilt starten.
+
 ## Wat kun je daar aanpassen?
 
 | Formulier | Waarvoor |
@@ -50,26 +53,32 @@ Na het opslaan staat de wijziging na ongeveer 1 tot 2 minuten op de website.
 
 ## Inloggen
 
-Er zijn twee manieren. Kies degene die past.
+Er zijn drie manieren. In een Nederlandse browser zijn de knoppen Nederlands, anders Engels.
 
-**1. Met een toegangstoken (aanbevolen, werkt overal)**
+**1. Met GitHub**
+
+Klik op **Inloggen met GitHub** (*Sign In with GitHub*) en log in met een GitHub-account dat in deze
+repository mag schrijven. Dit werkt op `preview.vgsd.nl`; voor een ander domein moet dat eerst worden
+toegestaan (zie `TODO.md`, "Als het echte domein live gaat").
+
+**2. Met een toegangstoken**
 
 1. Log in op GitHub met het verenigingsaccount en ga naar
    *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*.
 2. Naam: bijvoorbeeld "Website beheer". Vervaldatum: maximaal 1 jaar.
 3. *Repository access*: kies **Only select repositories** en selecteer `VGSD-website-2026`.
 4. *Permissions → Repository permissions*: zet **Contents** op **Read and write**. Verder niets.
-5. Kopieer het token, ga naar de beheerpagina, klik op **Sign In Using Access Token** en plak het.
+5. Kopieer het token, ga naar de beheerpagina, klik op **Inloggen met een toegangstoken**
+   (*Sign In Using Access Token*) en plak het.
 
 Het token blijft alleen in jouw browser bewaard. Tref je een nieuw apparaat, maak dan een nieuw token.
 Bij overdracht aan een nieuwe webmaster: trek het oude token in (GitHub → dezelfde pagina → *Delete*).
 
-**2. Lokaal (op de computer waar de projectmap staat)**
+**3. Lokaal (op de computer waar de projectmap staat)**
 
-Start `site-bekijken.bat`, ga naar `http://localhost:8000/admin/`, klik op **Work with Local Repository**
-en kies de projectmap. Wijzigingen worden dan in de bestanden opgeslagen; daarna moet je ze zelf
-committen en pushen. De knop **Sign In with GitHub** werkt nog niet (daarvoor is een extra kleine
-dienst nodig, zie `TODO.md`).
+Start `site-bekijken.bat`, ga naar `http://localhost:8000/admin/`, klik op **Werken met een lokale
+repository** (*Work with Local Repository*) en kies de projectmap. Wijzigingen worden
+dan in de bestanden opgeslagen; daarna moet je ze zelf committen en pushen.
 
 ## Een nieuw bestuur toevoegen
 
@@ -179,6 +188,19 @@ VVGSD-scraper staat in `scripts/vvgsd-scraper.mjs` en draait volgens het schema 
 `.github/workflows/vvgsd-scraper.yml`. Bewerk je de bestanden liever met de hand, dan kan dat ook;
 let op de haakjes en komma's.
 
+## De rondleiding bijwerken
+
+De teksten staan in `admin/rondleiding.json`, de werking in `admin/rondleiding.js`. Nieuwe, hernoemde en
+verplaatste pagina's in `admin/config.yml` doen vanzelf mee; een nieuwe pagina krijgt een algemene
+tekst tot je er een schrijft. Controleer na elke wijziging van de beheerpagina of alles nog klopt:
+
+```
+node scripts/rondleiding-controleren.mjs
+```
+
+Het script meldt pagina's en blokken die nieuw of verdwenen zijn. Pas dan de tekst en de lijst
+`blokken` van die pagina aan. Wijzigingen in losse velden ziet het script niet.
+
 ## Sveltia CMS bijwerken
 
 De beheeromgeving (Sveltia CMS) staat bewust op een vaste versie met een controlesom in `admin/index.html`.
@@ -189,7 +211,9 @@ en bereken de nieuwe controlesom met:
 curl -sL https://cdn.jsdelivr.net/npm/@sveltia/cms@NIEUW/dist/sveltia-cms.js | openssl dgst -sha384 -binary | openssl base64 -A
 ```
 
-Zet het resultaat achter `sha384-` bij `integrity`.
+Zet het resultaat achter `sha384-` bij `integrity`. Klik daarna de rondleiding helemaal door, want onderdelen
+kunnen verplaatst zijn (een onderdeel dat niet wordt gevonden, slaat hij over). Klopt alles, zet dan het
+nieuwe versienummer bij `sveltia` in `admin/rondleiding.json`.
 
 ## Opmaak (Tailwind), iconen en kaart
 
