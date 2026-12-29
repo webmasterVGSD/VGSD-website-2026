@@ -1,6 +1,6 @@
 {
   "uitleg": "Teksten van de rondleiding in de beheerpagina (admin/rondleiding.js). Bij 'paginas' hoort elke collectie uit config.yml, met de blokken waarvoor de tekst is geschreven. Controleren: node scripts/rondleiding-controleren.mjs. Tussen accolades staan knoppen; daar komt de tekst zoals die op het scherm staat.",
-  "sveltia": "0.217.0",
+  "sveltia": "5.26.3",
   "welkom": {
     "titel": "Welkom in het beheer",
     "tekst": "Hier pas je de teksten, foto's en lijsten van de website aan. Het menu bovenaan de site en de vormgeving staan in de code en kun je hier niet wijzigen. Tijdens deze rondleiding verandert er niets op de website."
@@ -98,7 +98,7 @@
   },
   "bovenbalk": {
     "titel": "De bovenbalk",
-    "tekst": "Van links naar rechts: het logo ({site}), de pagina's ({inhoud}), alle foto's ({media}), het zoekveld, het plusje ({aanmaken}) en je account ({account}), waar je ook uitlogt."
+    "tekst": "Van links naar rechts: het logo ({site}), de pagina's ({inhoud}), alle foto's ({media}), het zoekveld, het plusje ({aanmaken}) en je account ({account}), waar je ook uitlogt. Bij de foto's kun je mapjes maken. Mappen met \"(op slot)\" kun je alleen bekijken: die foto's vervang je op de pagina zelf."
   },
   "einde": {
     "titel": "Dat was het",

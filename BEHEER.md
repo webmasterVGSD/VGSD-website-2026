@@ -132,6 +132,29 @@ broncode doorzoeken het niet vinden. Er zijn daarom ook geen formulieren die iet
 mailen of appen gewoon. Op Langskomen maakt het keuzeblok alleen een voorgetypt bericht, dat de
 bezoeker zelf verstuurt.
 
+## Foto's ordenen in mapjes (mediapool)
+
+Klik in de bovenbalk op het foto-icoon (*Assets*). Links staan de mappen: Homepage, Activiteiten, Besturen
+enzovoort. Overige mappen staan onder *Global Assets*; *All Assets* toont alles door elkaar.
+
+- **Mapje maken**: open een map en klik op het map-icoon met een plusje (*New Folder*).
+- **Openen**: dubbelklik op het mapje. Uploaden doe je in de map die openstaat.
+- **Hernoemen of verwijderen**: via het menu ⋮ op het mapje. Verwijderen haalt ook alle foto's erin weg.
+- **Foto verplaatsen**: klik de foto aan, dan ⋮ bovenaan → *Move*.
+
+**Mappen op slot.** Bij Activiteiten, Besturen, Disputen, Kasten en Langskomen staat een slotje. Daar kun je niets
+verplaatsen, hernoemen of verwijderen. De reden: die foto's staan op de website met een eigen uitsnede, en
+Sveltia past de pagina dan niet aan. De foto zou van de website verdwijnen. (De foto van Wonen in Delft
+staat in de map Kasten.) Een foto vervangen kan wel: doe dat op de pagina zelf, met *Andere foto uploaden…* of
+*Bestaande foto kiezen…*. Een oude foto uit zo'n map opruimen kan alleen op GitHub; controleer eerst of
+hij nergens meer gebruikt wordt.
+
+In de andere mappen, ook die van de Homepage, past Sveltia de pagina vanzelf aan als je een foto verplaatst
+of hernoemt.
+
+Technisch: het slot is `readonly: true` bij `asset_collections` in `admin/config.yml`; de uitleg op het scherm komt uit
+`admin/op-slot.js`. Krijgt een nieuwe pagina een bijsnijdveld (`vgsd-foto…`), zet de map van dat veld dan ook op slot.
+
 ## Een stap aan de geschiedenis-tijdlijn toevoegen
 
 Open **Geschiedenis → Geschiedenispagina**. Bovenaan staat de tekst boven de tijdlijn; daaronder de

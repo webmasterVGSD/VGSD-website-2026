@@ -14,13 +14,82 @@ backend:
     deleteMedia: 'Beheer: foto "{{path}}" verwijderd'
 
 site_url: https://preview.vgsd.nl
-logo_url: https://preview.vgsd.nl/images/logo/vgsd-logo.svg
+logo:
+  src: https://preview.vgsd.nl/images/logo/vgsd-logo.svg
 
-# Foto's van besturen komen in deze map. De website leest het pad zoals het in de gegevens staat.
-# Andere collecties (zoals Activiteiten) wijzen hun foto's naar een eigen map via media_folder/
-# public_folder op het foto-veld zelf; dit is alleen de standaardmap voor de rest.
-media_folder: /images/photos/besturen
-public_folder: /images/photos/besturen
+# De hoofdmap van de mediapool: hierin kun je op de beheerpagina mapjes maken en bladeren. De website
+# leest het pad zoals het in de gegevens staat. Elk foto-veld heeft hieronder een eigen media_folder/
+# public_folder, zodat nieuwe foto's vanzelf in de goede map komen; geef een nieuw foto-veld die ook.
+media_folder: /images/photos
+public_folder: /images/photos
+
+# De mappen in de zijbalk van de mediapool. Sveltia laat een map die bij een foto-veld hoort niet
+# vanzelf zien onder "Global Assets"; zonder deze lijst zijn die foto's daar niet per map te vinden.
+# "readonly" = op slot: in deze mappen staan foto's uit de bijsnijdvelden (vgsd-foto...). Sveltia past die
+# pagina's niet aan als je zo'n foto verplaatst, hernoemt of verwijdert, waardoor de foto van de site zou
+# verdwijnen. Uploaden via de pagina zelf blijft werken. Een bijsnijdveld mag daarom alleen uit zijn eigen
+# map kiezen ("folders: [field]"), en die map hoort hier op slot. admin/op-slot.js toont de uitleg.
+asset_collections:
+  - name: media_home
+    label: Homepage
+    icon: home
+    media_folder: /images/photos/home
+    public_folder: /images/photos/home
+  - name: media_leden
+    label: Leden aan het woord
+    icon: person
+    media_folder: /images/photos/leden
+    public_folder: /images/photos/leden
+  - name: media_instagram
+    label: Instagram
+    icon: photo_camera
+    media_folder: /images/photos/instagram
+    public_folder: /images/photos/instagram
+  - name: media_activiteiten
+    label: Activiteiten (op slot)
+    icon: lock
+    media_folder: /images/photos/Activiteiten
+    public_folder: /images/photos/Activiteiten
+    readonly: true
+  - name: media_besturen
+    label: Besturen (op slot)
+    icon: lock
+    media_folder: /images/photos/besturen
+    public_folder: /images/photos/besturen
+    readonly: true
+  - name: media_disputen
+    label: Disputen (op slot)
+    icon: lock
+    media_folder: /images/photos/disputen
+    public_folder: /images/photos/disputen
+    readonly: true
+  - name: media_kasten
+    label: Kasten (op slot)
+    icon: lock
+    media_folder: /images/photos/Kasten
+    public_folder: /images/photos/Kasten
+    readonly: true
+  - name: media_vvgsd
+    label: VVGSD
+    icon: sports_soccer
+    media_folder: /images/photos/vvgsd
+    public_folder: /images/photos/vvgsd
+  - name: media_fotoalbum
+    label: Fotoalbum
+    icon: photo_library
+    media_folder: /images/photos/fotoalbum
+    public_folder: /images/photos/fotoalbum
+  - name: media_langskomen
+    label: Langskomen (op slot)
+    icon: lock
+    media_folder: /images/photos/langskomen
+    public_folder: /images/photos/langskomen
+    readonly: true
+  - name: media_logos
+    label: Logo's
+    icon: handshake
+    media_folder: /images/logos
+    public_folder: /images/logos
 
 # Elke pagina van de site heeft hieronder een eigen collectie (ongeveer in de volgorde van het
 # menu op de site). Binnen een collectie is elk blok van die pagina een eigen bestand in data/
@@ -250,6 +319,10 @@ collections:
                 required: false
                 media_folder: /images/photos/Activiteiten
                 public_folder: /images/photos/Activiteiten
+                media_libraries:
+                  default:
+                    config:
+                      folders: [field]
                 hint: >-
                   Upload de foto, sleep hem in het kader om te bepalen welk deel zichtbaar blijft,
                   en klik op Opslaan. De foto wordt automatisch verkleind. Zonder foto toont de
@@ -405,6 +478,12 @@ collections:
                 label: Foto
                 widget: vgsd-foto
                 required: false
+                media_folder: /images/photos/besturen
+                public_folder: /images/photos/besturen
+                media_libraries:
+                  default:
+                    config:
+                      folders: [field]
                 hint: >-
                   Liefst een liggende groepsfoto. Upload de foto, sleep hem in het kader om te
                   bepalen welk deel zichtbaar blijft, en klik op Opslaan. De foto wordt automatisch
@@ -572,6 +651,10 @@ collections:
                 required: false
                 media_folder: /images/photos/disputen
                 public_folder: /images/photos/disputen
+                media_libraries:
+                  default:
+                    config:
+                      folders: [field]
                 hint: >-
                   Upload de foto, sleep hem in het kader om te bepalen welk deel zichtbaar blijft, en
                   klik op Opslaan. Zonder foto loopt de tekst over de volle breedte.
@@ -639,6 +722,10 @@ collections:
                 required: false
                 media_folder: /images/photos/Kasten
                 public_folder: /images/photos/Kasten
+                media_libraries:
+                  default:
+                    config:
+                      folders: [field]
                 hint: >-
                   Upload de foto, sleep hem in het kader om te bepalen welk deel zichtbaar blijft op
                   het kaartje, en klik op Opslaan. De foto wordt automatisch verkleind.
@@ -978,6 +1065,10 @@ collections:
             widget: vgsd-foto-activiteiten
             media_folder: /images/photos/Kasten
             public_folder: /images/photos/Kasten
+            media_libraries:
+              default:
+                config:
+                  folders: [field]
           - name: fotoAlt
             label: Korte omschrijving van de foto
             widget: string
@@ -1034,6 +1125,10 @@ collections:
             widget: vgsd-foto-activiteiten
             media_folder: /images/photos/langskomen
             public_folder: /images/photos/langskomen
+            media_libraries:
+              default:
+                config:
+                  folders: [field]
           - name: fotoAlt
             label: Korte omschrijving van de foto
             widget: string
