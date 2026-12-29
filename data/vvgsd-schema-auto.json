@@ -1,203 +1,203 @@
 {
-  "bijgewerkt": "2026-12-07T12:47:41.184Z",
+  "bijgewerkt": "2026-12-29T14:02:45.207Z",
   "wedstrijden": [
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 2,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 1
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "Ampel 2",
       "uit": "VVvTP – A",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 0,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 2
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "VV De Benenbrekers",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 6,
+      "uitScore": 2,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 3
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "Booterbal",
       "uit": "De uitgelootgieters",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 11,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 4
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "Club Tower Brugge",
       "uit": "Team Tesla",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 0,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 5
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "DHL dreamteam",
       "uit": "De Raafschap",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 10,
+      "uitScore": 3,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 6
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "Natte Honden",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 5,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 7
     },
     {
       "datum": "2026-09-14",
       "tijd": "19:00",
       "thuis": "Jiyan",
       "uit": "MTT Gunners",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 1,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 8
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "Al-Cohol",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 2,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 9
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "VVGSD",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 9,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 10
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "Ampel 2",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 8,
+      "uitScore": 1,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 11
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "Team Tesla",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 4,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 12
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "Booterbal",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 14,
+      "uitScore": 0,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 13
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "Natte Honden",
       "uit": "Club Tower Brugge",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 7,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 14
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 2,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 15
     },
     {
       "datum": "2026-09-21",
       "tijd": "19:00",
       "thuis": "Jiyan",
       "uit": "DreamTeamTeam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 7,
+      "uitScore": 4,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 16
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 4,
+      "uitScore": 5,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 17
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "De uitgelootgieters",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 7,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 18
     },
     {
       "datum": "2026-09-28",
@@ -208,568 +208,568 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 19
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "Ampel 2",
       "uit": "De Raafschap",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 8,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 20
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "VV De Benenbrekers",
       "uit": "Natte Honden",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 2,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 21
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "Booterbal",
       "uit": "MTT Gunners",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 14,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 22
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "Club Tower Brugge",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 4,
+      "uitScore": 5,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 23
     },
     {
       "datum": "2026-09-28",
       "tijd": "19:00",
       "thuis": "DHL dreamteam",
       "uit": "DreamTeamTeam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 7,
+      "uitScore": 3,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 24
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "Al-Cohol",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 1,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 25
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "Team Tesla",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 0,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 26
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "VVvTP – A",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 3,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 27
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "Natte Honden",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 6,
+      "uitScore": 3,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 28
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "Ampel 2",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 0,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 29
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "Jiyan",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 7,
+      "uitScore": 3,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 30
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "Booterbal",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 16,
+      "uitScore": 2,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 31
     },
     {
       "datum": "2026-10-05",
       "tijd": "19:00",
       "thuis": "DHL dreamteam",
       "uit": "Club Tower Brugge",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 1,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 32
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "Team Tesla",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 4,
+      "uitScore": 3,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 33
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "De Raafschap",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 6,
+      "uitScore": 0,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 34
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "VVGSD",
       "uit": "Natte Honden",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 0,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 35
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "MTT Gunners",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 4,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 36
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "Zware Jongens",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 2,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 37
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "Ampel 2",
       "uit": "DreamTeamTeam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 4,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 38
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "VV De Benenbrekers",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 6,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 39
     },
     {
       "datum": "2026-10-12",
       "tijd": "19:00",
       "thuis": "Booterbal",
       "uit": "Club Tower Brugge",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 10,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 40
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "Al-Cohol",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 3,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 41
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "Natte Honden",
       "uit": "Team Tesla",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 2,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 42
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "De uitgelootgieters",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 0,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 43
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "VVGSD",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 10,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 44
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "VVvTP – A",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 4,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 45
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "Zware Jongens",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 4,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 46
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "Club Tower Brugge",
       "uit": "Ampel 2",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 15,
+      "uitScore": 0,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 47
     },
     {
       "datum": "2026-10-19",
       "tijd": "19:00",
       "thuis": "Booterbal",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 8,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 48
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "Natte Honden",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 9,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 49
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "MTT Gunners",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 0,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 50
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "Team Tesla",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 0,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 51
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "DreamTeamTeam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 2,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 52
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "VVGSD",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 18,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 53
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "Club Tower Brugge",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 5,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 54
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "Zware Jongens",
       "uit": "Booterbal",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 1,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 55
     },
     {
       "datum": "2026-10-26",
       "tijd": "19:00",
       "thuis": "Ampel 2",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 8,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 56
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "Al-Cohol",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 2,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 57
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "Jiyan",
       "uit": "Natte Honden",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 7,
+      "uitScore": 4,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 58
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "De Raafschap",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 2,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 59
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "DHL dreamteam",
       "uit": "Team Tesla",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 0,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 60
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "Club Tower Brugge",
       "uit": "De uitgelootgieters",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 2,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 61
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "Booterbal",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 12,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 62
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "VV De Benenbrekers",
       "uit": "VVvTP – A",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 0,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 63
     },
     {
       "datum": "2026-11-09",
       "tijd": "19:00",
       "thuis": "Ampel 2",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 8,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 64
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 10,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 65
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "DreamTeamTeam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 7,
+      "uitScore": 3,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 66
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "Natte Honden",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 8,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 67
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "Club Tower Brugge",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 6,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 68
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "Team Tesla",
       "uit": "Booterbal",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 11,
+      "uitScore": 3,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 69
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 9,
+      "uitScore": 1,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 70
     },
     {
       "datum": "2026-11-16",
@@ -780,40 +780,40 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 71
     },
     {
       "datum": "2026-11-16",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 5,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 72
     },
     {
       "datum": "2026-11-23",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "Al-Cohol",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 0,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 73
     },
     {
       "datum": "2026-11-23",
       "tijd": "19:00",
       "thuis": "DHL dreamteam",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 11,
+      "uitScore": 0,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 74
     },
     {
       "datum": "2026-11-23",
@@ -824,7 +824,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 75
     },
     {
       "datum": "2026-11-23",
@@ -835,29 +835,29 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 76
     },
     {
       "datum": "2026-11-23",
       "tijd": "19:00",
       "thuis": "VV De Benenbrekers",
       "uit": "De Raafschap",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 5,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 77
     },
     {
       "datum": "2026-11-23",
       "tijd": "19:00",
       "thuis": "Team Tesla",
       "uit": "Ampel 2",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 2,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 78
     },
     {
       "datum": "2026-11-23",
@@ -868,238 +868,238 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 79
     },
     {
       "datum": "2026-11-23",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 11,
+      "uitScore": 2,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 80
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 13,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 81
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "Club Tower Brugge",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 3,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 82
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "Jiyan",
       "uit": "Booterbal",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 10,
+      "uitScore": 2,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 83
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 0,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 84
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "Natte Honden",
       "uit": "Ampel 2",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 13,
+      "uitScore": 2,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 85
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 2,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 86
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "Team Tesla",
       "uit": "VVvTP – A",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 2,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 87
     },
     {
       "datum": "2026-11-30",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 12,
+      "uitScore": 1,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 88
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "Club Tower Brugge",
       "uit": "Al-Cohol",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 0,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 89
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "Booterbal",
       "uit": "DHL dreamteam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 15,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 90
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "VV De Benenbrekers",
       "uit": "DreamTeamTeam",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 1,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 91
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "Ampel 2",
       "uit": "Jiyan",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 0,
+      "uitScore": 15,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 92
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "Zware Jongens",
       "uit": "MTT Gunners",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 3,
+      "uitScore": 2,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 93
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "VVvTP – A",
       "uit": "Natte Honden",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 4,
+      "uitScore": 7,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 94
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "VVGSD",
       "uit": "De Raafschap",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 1,
+      "uitScore": 8,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 95
     },
     {
       "datum": "2026-12-07",
       "tijd": "19:00",
       "thuis": "De uitgelootgieters",
       "uit": "Team Tesla",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 2,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 96
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "Al-Cohol",
       "uit": "Booterbal",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 12,
+      "uitScore": 0,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 97
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "Club Tower Brugge",
       "uit": "VV De Benenbrekers",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 5,
+      "uitScore": 1,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 98
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "DHL dreamteam",
       "uit": "Ampel 2",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 12,
+      "uitScore": 1,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 99
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "DreamTeamTeam",
       "uit": "Zware Jongens",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 8,
+      "uitScore": 1,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 100
     },
     {
       "datum": "2026-12-14",
@@ -1110,40 +1110,40 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 101
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "MTT Gunners",
       "uit": "VVGSD",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 9,
+      "uitScore": 0,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 102
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "Natte Honden",
       "uit": "De uitgelootgieters",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 2,
+      "uitScore": 2,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 103
     },
     {
       "datum": "2026-12-14",
       "tijd": "19:00",
       "thuis": "De Raafschap",
       "uit": "Team Tesla",
-      "gespeeld": false,
-      "thuisScore": null,
-      "uitScore": null,
+      "gespeeld": true,
+      "thuisScore": 6,
+      "uitScore": 2,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 104
     },
     {
       "datum": "2027-01-04",
@@ -1154,7 +1154,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 105
     },
     {
       "datum": "2027-01-04",
@@ -1165,7 +1165,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 106
     },
     {
       "datum": "2027-01-04",
@@ -1176,7 +1176,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 107
     },
     {
       "datum": "2027-01-04",
@@ -1187,7 +1187,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 108
     },
     {
       "datum": "2027-01-04",
@@ -1198,7 +1198,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 109
     },
     {
       "datum": "2027-01-04",
@@ -1209,7 +1209,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 110
     },
     {
       "datum": "2027-01-04",
@@ -1220,7 +1220,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 111
     },
     {
       "datum": "2027-01-04",
@@ -1231,7 +1231,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 112
     },
     {
       "datum": "2027-01-11",
@@ -1242,7 +1242,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 113
     },
     {
       "datum": "2027-01-11",
@@ -1253,7 +1253,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 114
     },
     {
       "datum": "2027-01-11",
@@ -1264,7 +1264,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 115
     },
     {
       "datum": "2027-01-11",
@@ -1275,7 +1275,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 116
     },
     {
       "datum": "2027-01-11",
@@ -1286,7 +1286,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 2A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 117
     },
     {
       "datum": "2027-01-11",
@@ -1297,7 +1297,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 1B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 118
     },
     {
       "datum": "2027-01-11",
@@ -1308,7 +1308,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Hockey Field 2B",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 119
     },
     {
       "datum": "2027-01-11",
@@ -1319,7 +1319,7 @@
       "thuisScore": null,
       "uitScore": null,
       "veld": "Football Field 1A",
-      "wedstrijdnummer": null
+      "wedstrijdnummer": 120
     }
   ]
 }

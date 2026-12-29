@@ -4,7 +4,10 @@
 // Draait periodiek via .github/workflows/vvgsd-scraper.yml (GitHub Action). Kan ook lokaal
 // getest worden met: node scripts/vvgsd-scraper.mjs
 //
-// De koppeling van "onze veldnaam" (bv. "punten") naar "de koptekst op Playpass" (bv. "Points")
+// Gebruikt de openbare Playpass-API (uitleg: https://playpass.com/developers), niet de HTML van de
+// website: die veranderde in december 2026 van opzet, waardoor de scraper stukging.
+//
+// De koppeling van "onze veldnaam" (bv. "punten") naar "de kolomtitel op Playpass" (bv. "Points")
 // staat niet hier in de code, maar in data/paginas/vvgsd/standEnSchema.json (standKolommen),
 // bewerkbaar via de beheerpagina (collectie "VVGSD", kopje "Stand en schema"). Verandert Playpass
 // een koptekst, dan pas je alleen dat veldje aan — geen code-wijziging nodig. Dit script raakt
@@ -21,14 +24,31 @@ const INSTELLINGEN_PAD = path.join(DATA_MAP, 'paginas', 'vvgsd', 'standEnSchema.
 const STAND_PAD = path.join(DATA_MAP, 'vvgsd-stand-auto.json');
 const SCHEMA_PAD = path.join(DATA_MAP, 'vvgsd-schema-auto.json');
 
+const API = 'https://playpass.com/api/schedules';
 const VERZOEK_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (compatible; VGSD-website-scraper/1.0; +https://preview.vgsd.nl)',
+  Accept: 'application/json',
+  // De kolomtitels volgen de taal van het verzoek; de koppeling gaat uit van Engels.
+  'Accept-Language': 'en',
+  // Vaste versie, zodat een nieuwe API-versie de gegevens niet ongemerkt verandert. Geeft Playpass
+  // "unsupported_api_version", zie dan https://playpass.com/developers#api-versioning-and-deprecations
+  'X-Playpass-Api-Version': '2026-12-16',
 };
 
-async function haalOp(url, extraHeaders) {
-  const antwoord = await fetch(url, { headers: { ...VERZOEK_HEADERS, ...extraHeaders } });
-  if (!antwoord.ok) throw new Error(`${url} gaf status ${antwoord.status}`);
-  return antwoord.text();
+async function haalOp(url) {
+  const antwoord = await fetch(url, { headers: VERZOEK_HEADERS });
+  if (!antwoord.ok) {
+    const uitleg = (await antwoord.text()).slice(0, 300);
+    throw new Error(`${url} gaf status ${antwoord.status}: ${uitleg}`);
+  }
+  return antwoord.json();
+}
+
+// De code van de poule is het laatste stukje van de link: ".../mel-26-27-19-00-20-00-RyMJz3Y".
+function pouleCode(bronUrl) {
+  const code = /([A-Za-z0-9]+)\/?$/.exec(new URL(bronUrl).pathname);
+  if (!code) throw new Error(`Geen poulecode gevonden in de bronlink "${bronUrl}".`);
+  return code[1];
 }
 
 function leesJson(bestand, standaard) {
@@ -37,124 +57,74 @@ function leesJson(bestand, standaard) {
 
 // --- Stand -----------------------------------------------------------------------------------
 
-function parseStandings(html, standKolommen) {
-  const theadMatch = html.match(/<thead>([\s\S]*?)<\/thead>/);
-  if (!theadMatch) throw new Error('Geen tabelkop (thead) gevonden in de standen-pagina.');
+async function haalStandOp(code, { standKolommen, teamNaam }) {
+  const { data } = await haalOp(`${API}/${code}/standings`);
 
-  // Elke kolomkop: het zichtbare "title"-attribuut (bv. "Points") op dezelfde positie als de
-  // bijbehorende waarde verderop in elke rij.
-  const kopTitels = [];
-  const thRegex = /<th[^>]*>([\s\S]*?)<\/th>/g;
-  let th;
-  while ((th = thRegex.exec(theadMatch[1]))) {
-    const titleAttr = /title="([^"]*)"/.exec(th[0]);
-    kopTitels.push(titleAttr ? titleAttr[1].trim() : null);
-  }
-
-  // Voor elk ingesteld veld (bv. "punten" -> "Points"): op welke kolomindex staat die titel?
-  const kolomIndex = {};
+  // Voor elk ingesteld veld (bv. "punten" -> "Points"): hoe heet die kolom in de API?
+  const sleutels = {};
   for (const [veld, titel] of Object.entries(standKolommen || {})) {
-    const idx = kopTitels.findIndex((t) => t && t.toLowerCase() === String(titel).toLowerCase());
-    if (idx === -1) {
+    const kolom = data.columns.find((k) => k.title.toLowerCase() === String(titel).trim().toLowerCase());
+    if (!kolom) {
       throw new Error(
-        `Kolom "${titel}" (voor het veld "${veld}") niet gevonden op de standenpagina. ` +
-        `Beschikbare kolomtitels: ${kopTitels.filter(Boolean).join(', ')}`
+        `Kolom "${titel}" (voor het veld "${veld}") niet gevonden in de stand. ` +
+        `Beschikbare kolomtitels: ${data.columns.map((k) => k.title).join(', ')}`
       );
     }
-    kolomIndex[veld] = idx;
+    sleutels[veld] = kolom.key;
   }
 
-  const teams = [];
-  const rijRegex = /<tr[^>]*>\s*<td class="pl-0 tabular-nums">(\d+)<\/td>([\s\S]*?)<\/tr>/g;
-  let rij;
-  while ((rij = rijRegex.exec(html))) {
-    const positie = Number(rij[1]);
-    const rest = rij[2];
-    const naamMatch = /standings-team-name[^>]*>[\s\S]*?<span[^>]*>([^<]+)<\/span>/.exec(rest);
-    if (!naamMatch) continue;
-    const naam = naamMatch[1].trim();
-
-    // Alle overige <td>-waarden van deze rij, in volgorde (index 0 = de kolom na de teamnaam
-    // in de kop-array, dus we tellen de kop-array vanaf kolomindex 2 t/m het einde).
-    const tdWaarden = [];
-    const tdRegex = /<td[^>]*>\s*([\s\S]*?)\s*<\/td>/g;
-    let td;
-    while ((td = tdRegex.exec(rest))) tdWaarden.push(td[1].replace(/<[^>]+>/g, '').trim());
-
-    const team = { positie, naam };
-    for (const [veld, idx] of Object.entries(kolomIndex)) {
-      // idx telt vanaf de eerste kolomkop (Positie, kolomkop-index 0); tdWaarden begint pas ná
-      // de losse positie-kolom (die de rijRegex al apart heeft afgesplitst), dus trek er 1 vanaf.
-      const waarde = tdWaarden[idx - 1];
-      const getal = Number(waarde);
-      team[veld] = Number.isFinite(getal) ? getal : waarde ?? null;
+  // Bij meerdere poules: die van ons eigen team.
+  const poule = data.groups.find((g) => g.contestants.some((t) => t.name === teamNaam)) || data.groups[0];
+  const teams = (poule ? poule.contestants : []).map((t) => {
+    const team = { positie: t.rank, naam: t.name };
+    for (const [veld, sleutel] of Object.entries(sleutels)) team[veld] = t[sleutel];
+    for (const [veld, waarde] of Object.entries(team)) {
+      if (veld === 'naam' ? !waarde : !Number.isFinite(waarde)) {
+        throw new Error(`Onverwachte waarde voor "${veld}" bij team "${t.name}": ${waarde}`);
+      }
     }
-    teams.push(team);
-  }
+    return team;
+  });
 
-  if (teams.length < 2) throw new Error(`Te weinig teams gevonden op de standenpagina (${teams.length}).`);
+  if (teams.length < 2) throw new Error(`Te weinig teams gevonden in de stand (${teams.length}).`);
   return teams;
 }
 
 // --- Wedstrijdschema ---------------------------------------------------------------------------
 
-function tijdNaar24u(tekst) {
-  const m = /(\d{1,2}):(\d{2})\s*(AM|PM)/i.exec(tekst || '');
-  if (!m) return null;
-  let uur = Number(m[1]) % 12;
-  if (/pm/i.test(m[3])) uur += 12;
-  return `${String(uur).padStart(2, '0')}:${m[2]}`;
+function naarWedstrijd(w) {
+  const thuisScore = w.score?.contestant_a ?? null;
+  const uitScore = w.score?.contestant_b ?? null;
+  const gespeeld = w.played && thuisScore !== null && uitScore !== null;
+  return {
+    datum: w.start_date,
+    tijd: w.start_time ? w.start_time.slice(0, 5) : null,
+    thuis: w.contestant_a.name,
+    uit: w.contestant_b.name,
+    gespeeld,
+    thuisScore: gespeeld ? thuisScore : null,
+    uitScore: gespeeld ? uitScore : null,
+    veld: w.court_name || null,
+    wedstrijdnummer: w.game_n ?? null,
+  };
 }
 
-function parseWedstrijdenUitPagina(html) {
-  const wedstrijden = [];
-  const datumRegex = /<details[^>]*id="date-(\d{8})"[^>]*>([\s\S]*?)<\/details>/g;
-  let datumSectie;
-  while ((datumSectie = datumRegex.exec(html))) {
-    const ruweDatum = datumSectie[1];
-    const datum = `${ruweDatum.slice(0, 4)}-${ruweDatum.slice(4, 6)}-${ruweDatum.slice(6, 8)}`;
-    const sectieHtml = datumSectie[2];
-
-    const spelRegex = /<turbo-frame frame_id="robin_game_\d+"[^>]*>([\s\S]*?)<\/turbo-frame>/g;
-    let spel;
-    while ((spel = spelRegex.exec(sectieHtml))) {
-      const blok = spel[1];
-      const teamNamen = [...blok.matchAll(/game-team-name[^"]*"[^>]*>([^<]+)</g)].map((m) => m[1].trim());
-      if (teamNamen.length < 2) continue;
-      const scores = [...blok.matchAll(/score played[^"]*">\s*(\d+)\s*</g)].map((m) => Number(m[1]));
-      const tijdMatch = /<time[^>]*title="([^"]+)"/.exec(blok);
-      const veldMatch = /\?sc=\d+"[^>]*>([^<]+)</.exec(blok);
-      const nummerMatch = /<p>\s*Match (\d+)\s*<\/p>/.exec(blok);
-
-      wedstrijden.push({
-        datum,
-        tijd: tijdMatch ? tijdNaar24u(tijdMatch[1]) : null,
-        thuis: teamNamen[0],
-        uit: teamNamen[1],
-        gespeeld: scores.length === 2,
-        thuisScore: scores.length === 2 ? scores[0] : null,
-        uitScore: scores.length === 2 ? scores[1] : null,
-        veld: veldMatch ? veldMatch[1].trim() : null,
-        wedstrijdnummer: nummerMatch ? Number(nummerMatch[1]) : null,
-      });
-    }
+async function haalWedstrijdenOp(code) {
+  const ruw = [];
+  let paginas = 1;
+  let totaal = 0;
+  for (let pagina = 1; pagina <= paginas; pagina += 1) {
+    const { data, meta } = await haalOp(`${API}/${code}/games?page=${pagina}`);
+    ruw.push(...data.schedule_games);
+    paginas = meta.schedule_games.total_pages;
+    totaal = meta.schedule_games.total_count;
   }
-  return wedstrijden;
-}
-
-async function haalWedstrijdenOp(robinPad) {
-  const alleWedstrijden = [];
-  for (let pagina = 1; pagina <= 50; pagina += 1) {
-    const html = await haalOp(`https://playpass.com${robinPad}/robin_games?page=${pagina}`, {
-      'Turbo-Frame': `robin_games_${pagina}`,
-      Accept: 'text/html',
-    });
-    const wedstrijdenOpPagina = parseWedstrijdenUitPagina(html);
-    if (wedstrijdenOpPagina.length === 0) break;
-    alleWedstrijden.push(...wedstrijdenOpPagina);
-  }
-  if (alleWedstrijden.length < 1) throw new Error('Geen wedstrijden gevonden in het schema.');
-  return alleWedstrijden;
+  if (ruw.length < 1) throw new Error('Geen wedstrijden gevonden in het schema.');
+  if (ruw.length !== totaal) throw new Error(`Schema onvolledig: ${ruw.length} van ${totaal} wedstrijden.`);
+  // Wedstrijden zonder datum of waarvan de teams nog niet bekend zijn, kan de site niet tonen.
+  return ruw
+    .filter((w) => w.start_date && w.contestant_a?.name && w.contestant_b?.name)
+    .map(naarWedstrijd);
 }
 
 // --- Hoofdprogramma ----------------------------------------------------------------------------
@@ -165,17 +135,9 @@ async function main() {
     throw new Error('data/paginas/vvgsd/standEnSchema.json ontbreekt of heeft geen "bronUrl".');
   }
 
-  const hoofdHtml = await haalOp(standEnSchema.bronUrl, {});
-  const standingsFrameSrc = /id="standings"[^>]*src="([^"]+)"/.exec(hoofdHtml);
-  if (!standingsFrameSrc) throw new Error('Kon de link naar de standenpagina niet vinden op de bronpagina.');
-  const robinPad = standingsFrameSrc[1].replace(/\/standings$/, '');
-
-  const standHtml = await haalOp(`https://playpass.com${standingsFrameSrc[1]}`, {
-    'Turbo-Frame': 'standings',
-    Accept: 'text/html',
-  });
-  const teams = parseStandings(standHtml, standEnSchema.standKolommen);
-  const wedstrijden = await haalWedstrijdenOp(robinPad);
+  const code = pouleCode(standEnSchema.bronUrl);
+  const teams = await haalStandOp(code, standEnSchema);
+  const wedstrijden = await haalWedstrijdenOp(code);
 
   const nu = new Date().toISOString();
   await writeFile(STAND_PAD, JSON.stringify({ bijgewerkt: nu, teams }, null, 2) + '\n', 'utf-8');

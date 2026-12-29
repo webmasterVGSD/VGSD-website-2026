@@ -154,10 +154,11 @@ inklapbare kopjes:
 - **Wedstrijdverslagen**: lijst met verslagen (titel, datum, tekst), ook met een toevoegknop.
 - **Stand en schema**: hier staat alles rond de automatische ophaling en de noodrem:
   - **Bron op Playpass**: de link naar de poule van VVGSD. Verandert die (nieuw seizoen), pas 'm hier aan.
-  - **Koppeling kolomkoppen op Playpass**: als de automatische stand ineens leeg of fout is, is de
-    kans groot dat Playpass een koptekst heeft hernoemd (bijvoorbeeld "Points" werd iets anders). Ga
-    naar de standenpagina op Playpass, houd de muis boven de kolomkop om de volledige naam te zien, en
-    zet die naam bij het juiste veld hier. Geen code-wijziging nodig.
+  - **Koppeling kolomkoppen op Playpass**: de Engelse kolomtitels waaraan de stand herkend wordt
+    (bijvoorbeeld "Points"). Hernoemt Playpass er een, dan mislukt de automatische bijwerking en mailt
+    GitHub daarover. Open in die mail "View workflow run" en klik op de stap "Scraper draaien": daar
+    staat welke titel niet gevonden is en welke er wel zijn. Zet de nieuwe titel hier bij het juiste
+    veld. Geen code-wijziging nodig.
   - **"Stand handmatig invoeren" / "Wedstrijdschema handmatig invoeren"**: laatste redmiddel, voor als
   de automatische ophaling om wat voor reden dan ook niet meer werkt (bijvoorbeeld Playpass is
   helemaal van opzet veranderd). Zet de schakelaar aan en vul de tabel/lijst daaronder zelf in — de
