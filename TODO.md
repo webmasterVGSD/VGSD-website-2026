@@ -1,5 +1,14 @@
 # TODO
 
+## Livegang op vgsd.nl (2026-12-29)
+
+- [x] Pagina's **Lid worden** (formulier = voorgetypt mailtje naar abactis@vgsd.nl) en **Privacybeleid**, doorverwijzingen voor oude adressen (mappen met `index.html`), `404.html`, favicon, kleinere hero-foto, sponsoradres sponsorcommissie@vgsd.nl, abactisnummer op de contactpagina. Gepusht naar preview. Backup van de oude site is volgens de webmaster klaar. Footernummer = abactis, WhatsApp-nummer = promotiecommissie.
+- [ ] Omschakelen, pas na bevestiging dat de backup van de oude site gecontroleerd is: `CNAME`, `admin/config.yml` (site_url, logo_url), `BEHEER.md`, Cloudflare `ALLOWED_DOMAINS`, GitHub-domeinverificatie, DNS, "Enforce HTTPS". Terugval: A `185.104.29.46`, AAAA `2a06:2ec0:1::100` (ook voor www).
+- [ ] **Ledenlogin bouwen** (later): WordPress op `leden.vgsd.nl` met zo min mogelijk plugins, voor ledengeschiedenis, foto's (uit Google Drive, met viewer, alleen voor leden) en aanmeldformulieren (lunch, maaltijden). "Log in" blijft in het menu staan (wijst nu naar "#").
+- [ ] Inschrijfdeadline en novitiaat 2027: echte data invullen (Lid worden en Veelgestelde vragen).
+- [ ] Privacyverklaring nalezen; het postadres van de oude verklaring (Postbus 1080) is vervangen door Julianalaan 7.
+- [ ] SPF-record van vgsd.nl controleren (`ip4:185.104.29.xxx` lijkt ongeldig).
+
 - [ ] Icoon voor de "Studentikoos"-kaart vervangen door een echte das/verenigingsdas-SVG (Phosphor heeft geen stropdas-icoon; nu tijdelijk een `coat-hanger`-icoon).
 - [ ] Echte hero-foto toevoegen op de homepage (staat nog op een tijdelijke stockfoto van Unsplash) — kan sinds 2026-09-24 zelf via **Homepage → Bovenaan de pagina → Foto**. De "Over ons"-sectie is op 2026-09-23 al vervangen door een echte foto (`images/photos/verenigingsfotos/verenigingsfoto-2025.jpg`, EJW 2025) — dat was een eigen inschatting welke van de twee stockfoto's deze foto het beste verving, zeg het als de hero-plek toch beter had gepast.
 - [ ] Instagram-link van VGSD invullen: `social.instagram` in `data/site.json` (staat nu leeg, het icoon in de footer wijst dan naar "#"). Het WhatsApp-icoon in de footer is al gekoppeld aan het WhatsApp-nummer. Adres, e-mail en telefoon zijn ingevuld.

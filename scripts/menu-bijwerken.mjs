@@ -177,7 +177,7 @@ ${desktop(pagina, actief)}
           <span class="text-ink-900/10">|</span>
           ${d2}
         </div>
-        <a href="${thuis}#word-lid" class="btn btn-primary inline-flex items-center rounded-full bg-brand-600 text-warm-50 px-5 py-2.5 text-sm font-semibold shadow-sm">
+        <a href="lid-worden.html" class="btn btn-primary inline-flex items-center rounded-full bg-brand-600 text-warm-50 px-5 py-2.5 text-sm font-semibold shadow-sm">
           Lid worden
         </a>
       </div>
@@ -197,7 +197,7 @@ ${mobiel(pagina, actief)}
         ${m2}
       </div>
 
-      <a href="${thuis}#word-lid" class="btn btn-primary mt-2 inline-flex items-center justify-center rounded-full bg-brand-600 text-warm-50 px-5 py-2.5 text-sm font-semibold">
+      <a href="lid-worden.html" class="btn btn-primary mt-2 inline-flex items-center justify-center rounded-full bg-brand-600 text-warm-50 px-5 py-2.5 text-sm font-semibold">
         Lid worden
       </a>
     </nav>

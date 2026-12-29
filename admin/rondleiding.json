@@ -58,6 +58,14 @@
       "blokken": ["intro", "info", "aanmelden"],
       "tekst": "De tekst en foto, en het blok waarmee iemand zich aanmeldt. Daar staan ook de studies om mee te lopen en de zinnen van het voorgetypte bericht."
     },
+    "lid_worden": {
+      "blokken": ["intro", "info", "formulier"],
+      "tekst": "De uitleg over lid worden en het novitiaat, en het inschrijfformulier met het mailadres waar aanmeldingen heen gaan. Controleer hier elk jaar de data."
+    },
+    "privacybeleid": {
+      "blokken": ["intro", "tekst"],
+      "tekst": "De privacyverklaring waar het inschrijfformulier naar verwijst."
+    },
     "veelgestelde_vragen": {
       "blokken": ["intro", "vragen", "cta"],
       "tekst": "De vragen en antwoorden. Controleer hier elk jaar of data en jaartallen nog kloppen."

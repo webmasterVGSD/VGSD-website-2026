@@ -1096,6 +1096,68 @@ collections:
                 label: Afsluiting (altijd, op een nieuwe regel)
                 widget: text
                 hint: Een Enter in dit veld wordt ook een nieuwe regel in het bericht.
+  - name: lid_worden
+    label: Lid worden
+    icon: person_add
+    files:
+      - name: intro
+        label: Tekst bovenaan de pagina
+        file: data/paginas/lid-worden/intro.json
+        fields:
+          - name: titel
+            label: Titel (H1)
+            widget: string
+          - name: tekst
+            label: Tekst onder de titel
+            widget: text
+      - name: info
+        label: Uitleg over lid worden
+        file: data/paginas/lid-worden/info.json
+        fields:
+          - name: tekst
+            label: Tekst
+            widget: text
+            hint: "Laat een lege regel tussen alinea's. Opmaak: **vet**, [linktekst](adres), {emailPr}, {email}."
+      - name: formulier
+        label: Inschrijfformulier (rood blok)
+        file: data/paginas/lid-worden/formulier.json
+        fields:
+          - name: tonen
+            label: Tonen op de site
+            widget: boolean
+            default: true
+          - name: titel
+            label: Titel
+            widget: string
+          - name: tekst
+            label: Tekst
+            widget: text
+          - name: email
+            label: E-mailadres
+            widget: string
+            hint: Aanmeldingen worden door de bezoeker zelf naar dit adres gemaild.
+  - name: privacybeleid
+    label: Privacybeleid
+    icon: privacy_tip
+    files:
+      - name: intro
+        label: Tekst bovenaan de pagina
+        file: data/paginas/privacybeleid/intro.json
+        fields:
+          - name: titel
+            label: Titel (H1)
+            widget: string
+          - name: tekst
+            label: Tekst onder de titel
+            widget: text
+      - name: tekst
+        label: Privacyverklaring
+        file: data/paginas/privacybeleid/tekst.json
+        fields:
+          - name: tekst
+            label: Tekst
+            widget: text
+            hint: "Laat een lege regel tussen alinea's. Opmaak: **vet**, [linktekst](adres), {emailPr}, {email}."
   - name: veelgestelde_vragen
     label: Veelgestelde vragen
     icon: help
