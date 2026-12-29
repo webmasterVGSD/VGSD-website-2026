@@ -1,27 +1,27 @@
 {
-  "tonen": true,
+  "tonen": false,
   "titel": "TrafficToday",
   "logo": "/images/logos/traffictoday.png",
   "link": "https://www.traffictoday.nl/",
   "tekst": "",
   "partners": [
     {
+      "tonen": true,
       "naam": "Boeketcadeau",
       "logo": "/images/logos/boeketcadeau.png",
-      "link": "https://www.boeketcadeau.nl/",
-      "tonen": true
+      "link": "https://www.boeketcadeau.nl/"
     },
     {
+      "tonen": true,
       "naam": "inShared",
       "logo": "/images/logos/inshared.png",
-      "link": "https://www.inshared.nl/",
-      "tonen": true
+      "link": "https://www.inshared.nl/"
     },
     {
+      "tonen": true,
       "naam": "Rotimshop",
       "logo": "/images/logos/rotimshop.png",
-      "link": "https://www.rotimshop.nl/",
-      "tonen": true
+      "link": "https://www.rotimshop.nl/"
     }
   ]
 }
